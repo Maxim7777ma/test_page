@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Mini-CRM Repair — заявки на ремонт без хаоса</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Мини-CRM для заявок на ремонт: быстрое принятие обращений, статусы, напоминания и контроль исполнителей.">
+  <!-- Favicon (встроенный) -->
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23ffffff"/><path d="M20 40h24v4H20zM20 32h24v4H20zM20 24h24v4H20z" fill="%23EF1A00"/></svg>'>
+
+  <style>
+    :root{
+      --brand:#EF1A00; --ink:#0f172a; --muted:#667085; --paper:#fff; --bg:#f7f8fa;
+      --shadow:0 10px 30px rgba(2,6,23,.08); --radius:16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1080px;margin:0 auto;padding:20px}
+    .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--paper);box-shadow:var(--shadow);padding:14px 18px;border-radius:var(--radius);position:sticky;top:0;z-index:10}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800}
+    .logo-badge{width:28px;height:28px;border-radius:8px;background:var(--brand)}
+    .nav{display:flex;gap:14px;font-weight:600}
+    .btn{display:inline-block;background:var(--brand);color:#fff;padding:14px 18px;border-radius:12px;font-weight:800}
+    .btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;margin:22px 0}
+    .card{background:var(--paper);box-shadow:var(--shadow);border-radius:var(--radius);padding:22px}
+    h1{font-size:40px;line-height:1.1;margin:0 0 10px}
+    .lead{font-size:18px;color:var(--muted);margin:0 0 20px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .feat h3{margin:.2em 0 .3em}
+    .feat p{margin:0;color:var(--muted);font-size:14px}
+    .section{margin:24px 0}
+    .list{display:grid;gap:10px}
+    .list li{background:#fff;padding:12px 14px;border-radius:10px;border:1px solid #eceff3}
+    .footer{color:var(--muted);text-align:center;padding:28px 0}
+    .note{font-size:13px;color:var(--muted);margin-top:8px}
+    @media (max-width:920px){.hero{grid-template-columns:1fr}}
+    @media (max-width:680px){.grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:420px){.grid{grid-template-columns:1fr} h1{font-size:32px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="bar">
+      <div class="logo">
+        <span class="logo-badge"></span> Mini-CRM Repair
+      </div>
+      <nav class="nav">
+        <a href="#features">Функции</a>
+        <a href="#how">Как это работает</a>
+        <a href="#contact">Связаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="card">
+        <h1>Принимай и закрывай заявки на ремонт <br>быстро и прозрачно</h1>
+        <p class="lead">Мини-CRM для мастеров и сервисов: заявки из форм/мессенджеров, статусы, напоминания и контроль сроков — в одном окне.</p>
+        <div class="cta">
+          <!-- 👉 замени ссылку на свой контакт -->
+          <a class="btn" href="https://t.me/your_username" target="_blank" rel="noopener">Получить демо в Telegram</a>
+          <a class="btn ghost" href="#features">Посмотреть функции</a>
+        </div>
+        <p class="note">Работает как веб-приложение. Бэкенд не требуется для лендинга — эта страница статичная.</p>
+      </div>
+
+      <div class="card" style="min-height:280px;display:grid;place-items:center">
+        <!-- Лёгкий inline-макет без картинок -->
+        <svg viewBox="0 0 560 360" width="100%" height="100%" style="max-width:520px">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#ffd6cc"/><stop offset="1" stop-color="#ffe7e1"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="560" height="360" rx="18" fill="url(#g)"/>
+          <rect x="40" y="36" width="480" height="30" rx="8" fill="#fff"/>
+          <rect x="40" y="86" width="140" height="18" rx="6" fill="#EF1A00" opacity=".9"/>
+          <rect x="40" y="120" width="480" height="56" rx="12" fill="#fff"/>
+          <rect x="40" y="186" width="480" height="56" rx="12" fill="#fff"/>
+          <rect x="40" y="252" width="280" height="56" rx="12" fill="#fff"/>
+          <rect x="330" y="252" width="190" height="56" rx="12" fill="#EF1A00" opacity=".9"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="features" class="section card">
+      <h2 style="margin:0 0 8px">Что внутри</h2>
+      <div class="grid">
+        <div class="feat"><h3>Заявки</h3><p>Быстрый приём обращений и контактные данные клиента.</p></div>
+        <div class="feat"><h3>Статусы</h3><p>Новые → в работе → выполнено → оплата.</p></div>
+        <div class="feat"><h3>Напоминания</h3><p>Сроки, дедлайны и follow-up одним кликом.</p></div>
+        <div class="feat"><h3>Исполнители</h3><p>Назначение мастеров и контроль загрузки.</p></div>
+        <div class="feat"><h3>Файлы</h3><p>Фото поломки, чеки, акты — всё в заявке.</p></div>
+        <div class="feat"><h3>Отчёты</h3><p>Мини-аналитика по источникам и статусам.</p></div>
+      </div>
+    </section>
+
+    <section id="how" class="section card">
+      <h2 style="margin:0 0 8px">Как это работает</h2>
+      <ol class="list" style="list-style:none;padding:0;margin:0">
+        <li>Клиент оставляет заявку (форма/мессенджер/звонок).</li>
+        <li>Заявка попадает в Mini-CRM, ты назначаешь ответственного.</li>
+        <li>Меняешь статусы, прикрепляешь фото/комментарии.</li>
+        <li>Закрываешь заявку, фиксируешь оплату и результат.</li>
+      </ol>
+    </section>
+
+    <section id="contact" class="section card">
+      <h2 style="margin:0 0 8px">Связаться</h2>
+      <p>Напиши в Telegram — пришлю демо-доступ и чек-лист внедрения.</p>
+      <!-- 👉 замени ссылку -->
+      <p><a class="btn" href="https://t.me/your_username" target="_blank" rel="noopener">Написать в Telegram</a></p>
+      <p class="note">Нет Telegram? Пиши на email: <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    © 2025 Mini-CRM Repair · Сайт работает на GitHub Pages
+  </footer>
+</body>
+</html>
